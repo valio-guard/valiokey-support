@@ -1,6 +1,6 @@
 # ValioKey — Privacy Policy
 
-Updated November 16, 2026.
+Updated November 23, 2026.
 
 ValioKey is a zero-knowledge password manager. This policy covers the iPhone app in its TestFlight beta and the ValioKey for Chrome extension in its invitation-only beta. Both use the same server and the same rules. Use made-up test logins only: do not store real passwords in either beta.
 
@@ -16,6 +16,10 @@ Your logins are encrypted on your device (your iPhone, or your browser for the C
 - **Vault:** your encrypted logins, earlier encrypted versions, and information the server needs to sync them, such as their number, sizes and timestamps. The server can see this information even though it cannot read the logins.
 - **Security events:** a record of events such as sign-ins and password changes, with the time, device, platform, app version and IP address.
 - **Email and abuse protection:** queued emails until they are handled, and limited records used to slow repeated attempts.
+
+## Importing logins from another app
+
+If you import logins from another password app, you choose a CSV file and ValioKey reads it on your own device (the iPhone app or the Chrome extension). The file's contents are held in memory only until the logins are added or you cancel, and ValioKey does not keep a copy or send the file anywhere. The imported logins are encrypted on your device and then stored and synced like any other login. The export file holds your passwords in plain text: delete it yourself once the import is done, and check anywhere else you saved or sent it.
 
 ## Email
 
