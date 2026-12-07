@@ -6,7 +6,7 @@ Effective December 7, 2026.
 
 ValioKey is a password manager for iPhone, with a companion extension for Chrome. ValioKey Authenticator is a second iPhone app that keeps your one-time sign-in codes; this policy covers it too (see "ValioKey Authenticator" below).
 
-ValioKey is run by Valio Guard Inc., 13126 Careywood Dr, Sugar Land, TX 77478, USA ("we", "us"). You can reach us at [support@valioguard.com](mailto:support@valioguard.com).
+ValioKey is run by Tran Le, an individual developer, 13126 Careywood Dr, Sugar Land, TX 77478, USA ("we", "us"). You can reach us at [support@valioguard.com](mailto:support@valioguard.com).
 
 ## The short version
 
@@ -223,6 +223,6 @@ We will put the new text on this page and change the date at the top. For a chan
 
 ## Contact
 
-Valio Guard Inc., 13126 Careywood Dr, Sugar Land, TX 77478, USA
+Tran Le, 13126 Careywood Dr, Sugar Land, TX 77478, USA
 
 [support@valioguard.com](mailto:support@valioguard.com)
